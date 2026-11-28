@@ -2,7 +2,7 @@ import math
 
 import pytest
 
-from reference import (
+from nvfp4.reference import (
     combine_fields,
     decode_float,
     dequantize_nvfp4,

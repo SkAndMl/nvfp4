@@ -1,7 +1,7 @@
 import pytest
 import torch
 
-from nvfp4_torch import (
+from nvfp4.quantization import (
     E2M1_LUT,
     E4M3_LUT,
     decode_tensor,
@@ -9,7 +9,7 @@ from nvfp4_torch import (
     encode_tensor,
     quantize_nvfp4,
 )
-from reference import decode_e2m1, decode_e4m3, encode_e2m1, encode_e4m3
+from nvfp4.reference import decode_e2m1, decode_e4m3, encode_e2m1, encode_e4m3
 
 
 def test_tensor_encoding():

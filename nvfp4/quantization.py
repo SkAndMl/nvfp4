@@ -2,7 +2,7 @@ from dataclasses import dataclass
 
 import torch
 
-from reference import decode_e2m1, decode_e4m3
+from nvfp4.reference import decode_e2m1, decode_e4m3
 
 NVFP4_BLOCK_SIZE = 16
 E4M3_MAX = 448
@@ -121,3 +121,34 @@ def dequantize_nvfp4(q: NVFP4Tensor) -> torch.Tensor:
     )
 
     return weights.view(q.original_shape)
+
+
+# fp4/
+
+
+# reference.py
+# Scalar implementation from first principles
+
+
+# quantization.py
+# Vectorized NVFP4 implementation
+
+
+# checkpoint.py
+# Model quantization, saving and loading
+
+
+# evaluate.py
+# Logit comparison and perplexity
+
+
+# tests/
+# Unit tests and correctness verification
+
+
+# gpt2_nvfp4.pt
+# Compressed model checkpoint
+
+
+# README.md
+# Implementation details and benchmark results
